@@ -214,8 +214,8 @@ Details decided in the code:
 ## How to run
 
 ```bash
-git clone https://github.com/jovanailin/PRMLprojekat.git
-cd PRMLprojekat
+git clone https://github.com/jovanailin/diamonds-classical-ml.git
+cd diamonds-classical-ml
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev,notebook]"
